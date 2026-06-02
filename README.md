@@ -1,2 +1,2 @@
-# modelscope-notebook-adapter
-Codex skill for adapting and reproducing notebooks in ModelScope Notebook.
+# modelscope-notebook-develop
+Skill for adapting and reproducing notebooks in ModelScope Notebook, usable by any coding agent.
